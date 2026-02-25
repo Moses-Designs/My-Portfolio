@@ -4,27 +4,37 @@
 }
 .header{
     display: flex;
-   background-color: transparent;
     height: 30px;
     border-radius: auto;
+    
 }
+    body { overflow-x: hidden; }
+
 .nav-links{
-margin-left: 600px;
+margin-left: 640px;
 word-spacing: 35px;
+border: none;
+position: fixed;
+background-color: black;
+border: 1px solid black;
+border-width: 5px;
 }
 .container-1{
     background-color: transparent;
     border: none;
-    height: 700px;
+    height: 800px;
     margin-top: 40px;
+   
+
 
 }
 
 .style-one{
      float: right;
   margin-right: 50px;
-  width: 500px;
-  height: 500px;  
+  max-width: 500px;
+  width: 100%;
+  height: auto;  
   padding-top: 10px;
     border-radius: 20px;
   background-color: #1e1e1e;
@@ -40,15 +50,18 @@ button{
 .container-2{
     font-family: 'Times New Roman', Times, serif;
     width: 900px;
-    height: 400px;
+    height: 500px;
+  
+
    
     
 }
 .style-two{
     float: left;
-    width: 300px;
+    max-width: 300px;
+    width: 100%;
     margin-right: 300px; 
-    height: 300px;
+    height: auto;
     border-radius: 20px;
 }
 .skills{
@@ -86,3 +99,7 @@ button{
 .progress.css{width: 93%;}
 .progress.js{width: 87%;}
 .progress.react{width: 84%;}
+
+.container-3 {
+    text-align: center;
+}

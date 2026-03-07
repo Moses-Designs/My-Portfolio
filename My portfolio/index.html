@@ -112,6 +112,7 @@ nav {
   padding: 10px 22px; border: none;
   font-family: var(--display);
   letter-spacing: 1px; cursor: none;
+  border-radius: 5px;
   text-transform: uppercase;
   transition: background 0.2s, transform 0.2s;
 }
@@ -129,11 +130,14 @@ nav {
 #home::before {
   content: '';
   position: absolute; inset: 0;
-  background-image:
+  background-color: #0B0F1A;
+  background: radial-gradient(circle at 30% 40%,
+  rgba(250,204,21,0.15),transparent 40%);
+  /*background-image:
     linear-gradient(rgba(200, 241, 53, 0.04) 1px, transparent 1px),
     linear-gradient(90deg, rgba(200, 241, 53, 0.04) 1px, transparent 1px);
   background-size: 60px 60px;
-  mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black, transparent);
+  mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black, transparent);*/
 }
 
 /* Glowing orb */
@@ -142,7 +146,7 @@ nav {
   position: absolute;
   width: 600px; height: 600px;
   background: radial-gradient(circle, rgba(200,241,53,0.07) 0%, transparent 70%);
-  top: -100px; right: -100px;
+  top: -100px; right: -50px;
   border-radius: 50%;
   pointer-events: none;
 }
@@ -157,6 +161,7 @@ nav {
   border: 1px solid rgba(200, 241, 53, 0.2);
   color: var(--lime); font-size: 12px; font-weight: 500;
   padding: 6px 14px; margin-bottom: 28px;
+  border-radius: 4px;
   letter-spacing: 1px; text-transform: uppercase;
 }
 .hero-tag-dot {
@@ -207,6 +212,7 @@ nav {
   background: var(--lime); color: #080b12;
   font-family: var(--display); font-size: 13px; font-weight: 700;
   padding: 14px 32px; border: none;
+  border-radius: 10px;
   text-transform: uppercase; letter-spacing: 1px;
   cursor: none; transition: all 0.2s;
   display: inline-flex; align-items: center; gap: 8px;
@@ -220,6 +226,7 @@ nav {
   cursor: none; transition: all 0.2s;
   display: inline-flex; align-items: center; gap: 8px;
   text-decoration: none;
+  border-radius: 10px;
 }
 .btn-secondary:hover { border-color: var(--lime); color: var(--lime); transform: translateY(-2px); }
 
@@ -817,7 +824,7 @@ footer {
         <div class="project-desc">Personal portfolio showcasing projects, skills and services with modern animations.</div>
         <div class="project-links">
           <a class="project-link" href="#">Live Demo <i class="fas fa-arrow-right"></i></a>
-          <a class="project-link" href="#" style="color:var(--muted)">GitHub <i class="fab fa-github"></i></a>
+          <a class="project-link" href="https://github.com/Moses-Designs/My-Portfolio" target="_blank" style="color:var(--muted)">GitHub <i class="fab fa-github"></i></a>
         </div>
       </div>
     </div>
@@ -828,8 +835,8 @@ footer {
         <div class="project-name">Task Manager App</div>
         <div class="project-desc">Productivity app with drag-and-drop tasks, categories, and real-time sync.</div>
         <div class="project-links">
-          <a class="project-link" href="#">Live Demo <i class="fas fa-arrow-right"></i></a>
-          <a class="project-link" href="#" style="color:var(--muted)">GitHub <i class="fab fa-github"></i></a>
+          <a class="project-link" href="https://routinetracker-eta.vercel.app/">Live Demo <i class="fas fa-arrow-right"></i></a>
+          <a class="project-link" href="https://github.com/Moses-Designs/my--react-app" target="_blank" style="color:var(--muted)">GitHub <i class="fab fa-github"></i></a>
         </div>
       </div>
     </div>
@@ -906,14 +913,14 @@ footer {
           <div class="contact-icon"><i class="fas fa-envelope"></i></div>
           <div>
             <div class="contact-item-label">Email</div>
-            <div class="contact-item-val"><a href="mailto:mosesmaina@email.com">mosesmaina@email.com</a></div>
+            <div class="contact-item-val"><a href="mailto:mosesmaina261@gmail.com" target="_blank">mosesmaina261@gmail.com</a></div>
           </div>
         </div>
         <div class="contact-item reveal reveal-delay-3">
           <div class="contact-icon"><i class="fab fa-linkedin"></i></div>
           <div>
             <div class="contact-item-label">LinkedIn</div>
-            <div class="contact-item-val"><a href="#">linkedin.com/in/mosesmaina</a></div>
+            <div class="contact-item-val"><a href="https://www.linkedin.com/in/moses-maina-0316b53a3/" target="_blank">linkedin.com/in/mosesmaina</a></div>
           </div>
         </div>
         <div class="contact-item reveal reveal-delay-4">
@@ -929,7 +936,7 @@ footer {
       <form class="contact-form" onsubmit="handleForm(event)">
         <div class="form-group">
           <label class="form-label">Your Name</label>
-          <input type="text" class="form-input" placeholder="John Kamau" required>
+          <input type="text" class="form-input" placeholder="John Doe" required>
         </div>
         <div class="form-group">
           <label class="form-label">Email Address</label>
@@ -955,10 +962,10 @@ footer {
 <footer>
   <div class="footer-copy">© 2026 <span>Moses Maina</span>. Built with ❤️ in Nairobi.</div>
   <div class="social-links">
-    <a class="social-link" href="#" title="GitHub"><i class="fab fa-github"></i></a>
-    <a class="social-link" href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+    <a class="social-link" href="https://github.com/Moses-Designs" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+    <a class="social-link" href="https://www.linkedin.com/in/moses-maina-0316b53a3/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
     <a class="social-link" href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
-    <a class="social-link" href="#" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    <a class="social-link" href="https://wa.me/254792829822" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
   </div>
 </footer>
 
